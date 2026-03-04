@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería JS - Tu Pedido</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ Cafetería </h1>
+        <p>Armá tu pedido online</p>
+    </header>
+
+    <main class="container">
+        <section class="menu-section">
+            <h2>Nuestro Menú</h2>
+            <div id="contenedor-menu" class="grid-menu">
+            </div>
+        </section>
+
+        <section class="carrito-section">
+            <h2>Tu Pedido</h2>
+            <div id="contenedor-carrito">
+                <p class="carrito-vacio">Tu carrito está vacío.</p>
+            </div>
+
+            <div class="carrito-total">
+                <h3 id="total-precio">Total: $0</h3>
+                <button id="btn-finalizar" class="btn-finalizar">Finalizar Compra</button>
+                <button id="btn-vaciar" class="btn-vaciar">Vaciar Pedido</button>
+            </div>
+
+            <div id="mensaje-compra" class="mensaje-oculto"></div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+:root {
+    --cafe-oscuro: #4A3018;
+    --cafe-medio: #8B5A2B;
+    --crema: #F5F5DC;
+    --blanco: #FFFFFF;
+    --texto: #333333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--crema);
+    color: var(--texto);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* Menú */
+.menu-section {
+    flex: 2;
+}
+
+.grid-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.producto-card {
+    background: var(--blanco);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+.producto-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+    color: var(--cafe-oscuro);
+}
+
+.precio {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--cafe-medio);
+}
+
+/* Botones */
+button {
+    background-color: var(--cafe-medio);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: var(--cafe-oscuro);
+}
+
+.btn-vaciar {
+    background-color: #d9534f;
+    margin-top: 15px;
+}
+
+.btn-vaciar:hover {
+    background-color: #c9302c;
+}
+
+/* Carrito */
+.carrito-section {
+    flex: 1;
+    background: var(--blanco);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+.carrito-item p {
+    margin: 0;
+}
+
+.carrito-total {
+    margin-top: 20px;
+    border-top: 2px solid var(--cafe-oscuro);
+    padding-top: 15px;
+    text-align: right;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+.detalle-item p {
+    margin: 3px 0;
+}
+
+.acciones-item {
+    display: flex;
+    gap: 5px;
+}
+
+.acciones-item button {
+    width: auto;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+}
+
+.btn-restar {
+    background-color: #f0ad4e;
+}
+
+.btn-restar:hover {
+    background-color: #ec971f;
+}
+
+.btn-eliminar-todo {
+    background-color: #d9534f;
+}
+
+.btn-eliminar-todo:hover {
+    background-color: #c9302c;
+}
+
+
+.btn-finalizar {
+    background-color: #5cb85c;
+    margin-top: 15px;
+    font-size: 1.1rem;
+    padding: 12px;
+}
+
+.btn-finalizar:hover {
+    background-color: #4cae4c;
+}
+
+.mensaje {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.mensaje.exito {
+    background-color: #dff0d8;
+    color: #3c763d;
+    border: 1px solid #d6e9c6;
+}
+
+.mensaje.error {
+    background-color: #f2dede;
+    color: #a94442;
+    border: 1px solid #ebccd1;
+}
+
+.mensaje-oculto {
+    display: none;
+}
